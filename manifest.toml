@@ -19,13 +19,12 @@ code = "https://git.drupalcode.org/project/drupal_cms"
 cpe = "cpe:2.3:a:drupal:drupal"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
 
 ldap = false
-
 sso = false
 
 disk = "1500M"
@@ -93,4 +92,4 @@ ram.runtime = "256M"
     type = "mysql"
 
     [resources.composer]
-    version = "2.9.8"
+    version = "2.11.3"
