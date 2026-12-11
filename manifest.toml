@@ -7,7 +7,7 @@ name = "Drupal CMS"
 description.en = "Ready-to-use content management platform built on Drupal core"
 description.fr = "Plateforme de gestion de contenu prête à l'emploi basée sur Drupal core"
 
-version = "2.2.10~ynh1"
+version = "2.3.0~ynh1"
 
 maintainers = ["stepcellwolf"]
 
@@ -53,8 +53,8 @@ ram.runtime = "256M"
 
     [resources.sources.main]
     prefetch = false
-    url = "https://git.drupalcode.org/project/drupal_cms/-/archive/2.2.10/drupal_cms-2.2.10.tar.bz2"
-    sha256 = "97b9f7adf1f09bf180fc285d9a2bf473dad5ae847a00cefbd24eef161c0e7f10"
+    url = "https://git.drupalcode.org/project/drupal_cms/-/archive/2.3.0/drupal_cms-2.3.0.tar.bz2"
+    sha256 = "f1e573055ffd48277a04baa2eb4a548d2ef0123b9af38fec972b461fe5893988"
 
     autoupdate.strategy = "latest_gitlab_tag"
 
