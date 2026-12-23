@@ -7,7 +7,7 @@ name = "Drupal CMS"
 description.en = "Ready-to-use content management platform built on Drupal core"
 description.fr = "Plateforme de gestion de contenu prête à l'emploi basée sur Drupal core"
 
-version = "2.2.10~ynh1"
+version = "2.3.2~ynh1"
 
 maintainers = ["stepcellwolf"]
 
@@ -19,13 +19,12 @@ code = "https://git.drupalcode.org/project/drupal_cms"
 cpe = "cpe:2.3:a:drupal:drupal"
 
 [integration]
-yunohost = ">= 12.1.38"
+yunohost = ">= 12.1.40"
 helpers_version = "2.1"
 architectures = "all"
 multi_instance = true
 
 ldap = false
-
 sso = false
 
 disk = "1500M"
@@ -54,8 +53,8 @@ ram.runtime = "256M"
 
     [resources.sources.main]
     prefetch = false
-    url = "https://git.drupalcode.org/project/drupal_cms/-/archive/2.2.10/drupal_cms-2.2.10.tar.bz2"
-    sha256 = "97b9f7adf1f09bf180fc285d9a2bf473dad5ae847a00cefbd24eef161c0e7f10"
+    url = "https://git.drupalcode.org/project/drupal_cms/-/archive/2.3.2/drupal_cms-2.3.2.tar.bz2"
+    sha256 = "96f17d8f6323658b6ba552a830cfb8a24bd25ce8a210d4c24aeae2ab01e13d0d"
 
     autoupdate.strategy = "latest_gitlab_tag"
 
@@ -93,4 +92,4 @@ ram.runtime = "256M"
     type = "mysql"
 
     [resources.composer]
-    version = "2.9.8"
+    version = "2.11.3"
